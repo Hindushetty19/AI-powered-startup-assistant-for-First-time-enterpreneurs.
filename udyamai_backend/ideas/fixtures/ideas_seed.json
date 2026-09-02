@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "tuition",
+    "name": "Academic Tuition & Board Exam Coaching",
+    "category": "Education & Coaching",
+    "icon": "fa-graduation-cap",
+    "tags": [
+      "teaching",
+      "education",
+      "tutoring",
+      "subject",
+      "coaching",
+      "academics",
+      "maths",
+      "science",
+      "kids",
+      "classes"
+    ],
+    "min": 8000,
+    "max": 30000,
+    "demand": 88,
+    "competition": 55,
+    "unitSellingPrice": 900,
+    "unitCost": 90,
+    "defaultMonthlyFixed": 2500,
+    "defaultDailyUnits": 15,
+    "description": "After-school academic tuition for school students (Classes 1-12) covering Maths, Science, English, board exam prep, and doubt clearing.",
+    "targetCustomers": "Working parents, school students preparing for 10th/12th board exams, and neighborhood families wanting affordable coaching.",
+    "products": "Monthly batch tuition, 1-on-1 doubt solving, weekend crash courses, exam test-series packages.",
+    "marketing": [
+      "Handbill distribution outside local schools during parent-teacher meetings.",
+      "Offer 1 week free demo classes to new students.",
+      "Notice boards in local stationery and grocery shops.",
+      "Parent WhatsApp groups with weekly homework and test score updates."
+    ],
+    "resources": [
+      "Spacious teaching room with whiteboard and writing desks/mats.",
+      "Study worksheets, mock test papers, and dry-erase markers.",
+      "Digital attendance and fee management app."
+    ],
+    "budgetSplit": {
+      "Whiteboards, Desks & Room Setup": 40,
+      "Mock Tests & Study Materials": 25,
+      "Local Marketing & Signage": 15,
+      "Contingency Buffer": 20
+    },
+    "risks": [
+      {
+        "r": "Irregular fee payments from parents",
+        "s": "medium",
+        "m": "Implement digital UPI fee collection on the 1st of every month with auto receipts."
+      },
+      {
+        "r": "Seasonal drop in student count during summer vacations",
+        "s": "medium",
+        "m": "Run engaging summer bootcamps (Vedic Maths, spoken English, coding basics)."
+      },
+      {
+        "r": "Competition from large coaching chains",
+        "s": "low",
+        "m": "Offer personalized attention with small batch sizes (max 10 students per batch)."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Negligible recurring material cost (85%+ margin)",
+        "High repeat retention"
+      ],
+      "weaknesses": [
+        "Revenue capped by teacher hours unless assistant teachers hired"
+      ],
+      "opportunities": [
+        "Online hybrid classes for surrounding villages",
+        "Navodaya / Olympiad test prep"
+      ],
+      "threats": [
+        "EdTech app subscriptions offering discounted digital courses"
+      ]
+    }
+  },
+  {
+    "id": "skill_academy",
+    "name": "Computer Literacy, Coding & Skill Academy",
+    "category": "Education & Coaching",
+    "icon": "fa-laptop-code",
+    "tags": [
+      "coding",
+      "computer",
+      "skills",
+      "typing",
+      "tally",
+      "excel",
+      "design",
+      "software",
+      "youth",
+      "training"
+    ],
+    "min": 35000,
+    "max": 120000,
+    "demand": 82,
+    "competition": 45,
+    "unitSellingPrice": 1500,
+    "unitCost": 150,
+    "defaultMonthlyFixed": 5500,
+    "defaultDailyUnits": 12,
+    "description": "Practical job-oriented training center offering Computer Basics, Tally/GST Accounting, Python Coding, Graphic Design, and Spoken English.",
+    "targetCustomers": "College youth, job seekers, small business owners needing accounting skills, and school kids learning coding.",
+    "products": "3-Month Certification courses (Tally Prime, MS Office, Web Design), 1-Month spoken English workshops.",
+    "marketing": [
+      "Posters at local degree and intermediate colleges.",
+      "Placement tie-ups with local shops and accounting firms.",
+      "Free weekend masterclass on \"Digital Skills for High Income\"."
+    ],
+    "resources": [
+      "3-5 Refurbished desktop computers / laptops with high-speed internet.",
+      "Projector or large display screen for live demonstrations.",
+      "Course curriculum books and official completion certificates."
+    ],
+    "budgetSplit": {
+      "Refurbished PCs & Networking": 55,
+      "Desks & Room Interior": 20,
+      "Software & Course Modules": 10,
+      "Marketing & Banners": 8,
+      "Contingency Buffer": 7
+    },
+    "risks": [
+      {
+        "r": "Hardware failure or internet downtime",
+        "s": "medium",
+        "m": "Maintain backup 4G dongle and tie up with local hardware technician."
+      },
+      {
+        "r": "Students expecting guaranteed placement",
+        "s": "high",
+        "m": "Partner with local retail/CA firms for internship placement assistance."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "High student demand for practical job-ready skills",
+        "Multi-batch scalability"
+      ],
+      "weaknesses": [
+        "Upfront capital needed for computers and electricity power backup"
+      ],
+      "opportunities": [
+        "Govt skill development scheme (PMKVY) affiliation",
+        "Corporate training for local MSMEs"
+      ],
+      "threats": [
+        "Free YouTube learning alternatives"
+      ]
+    }
+  },
+  {
+    "id": "civil_contractor",
+    "name": "Residential Building Contractor & Civil Services",
+    "category": "Construction & Civil",
+    "icon": "fa-helmet-safety",
+    "tags": [
+      "construction",
+      "contractor",
+      "civil",
+      "building",
+      "masonry",
+      "renovation",
+      "home",
+      "repair",
+      "concrete"
+    ],
+    "min": 30000,
+    "max": 150000,
+    "demand": 84,
+    "competition": 48,
+    "unitSellingPrice": 4500,
+    "unitCost": 2800,
+    "defaultMonthlyFixed": 6000,
+    "defaultDailyUnits": 3,
+    "description": "End-to-end small residential construction, house extensions, slab casting, plastering, boundary wall masonry, and home remodeling.",
+    "targetCustomers": "Plot owners constructing new houses, homeowners wanting room extensions/renovations, and commercial shop owners.",
+    "products": "Turnkey home construction contracts (per sq. ft), bathroom/kitchen renovation packages, structural repairs.",
+    "marketing": [
+      "Signboards at active construction sites with contact numbers.",
+      "Tie-ups with local cement, steel, and hardware dealer stores for client leads.",
+      "Catalog booklet showcasing completed homes and floor plan blueprints.",
+      "Satisfied homeowner referrals with cash incentive."
+    ],
+    "resources": [
+      "Concrete mixer rental connection, scaffolding pipes, and masonry toolsets.",
+      "Vibrator machine, leveling instruments, and safety gear for labor.",
+      "Reliable roster of skilled masons, bar benders, and carpenters."
+    ],
+    "budgetSplit": {
+      "Scaffolding & Core Tools": 35,
+      "Labor Advance & Mobilization": 30,
+      "Safety Equipment & Transport": 15,
+      "Marketing & Blueprints": 8,
+      "Emergency Working Capital": 12
+    },
+    "risks": [
+      {
+        "r": "Labor absenteeism halting critical casting work",
+        "s": "high",
+        "m": "Maintain a backup network of 2 labor sub-contractors and weekly performance bonuses."
+      },
+      {
+        "r": "Material price escalation midway through project",
+        "s": "high",
+        "m": "Use milestone-linked contract clauses tying cement/steel rate spikes directly to client billing."
+      },
+      {
+        "r": "Delayed milestone client payments",
+        "s": "medium",
+        "m": "Collect 15-20% advance before each construction phase (Foundation, Slab, Plaster, Finishing)."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Huge contract ticket sizes (₹5 Lakh to ₹50 Lakh)",
+        "Continuous housing boom in semi-urban areas"
+      ],
+      "weaknesses": [
+        "High dependency on weather and labor discipline"
+      ],
+      "opportunities": [
+        "Prefabricated boundary walls and eco-friendly brickwork",
+        "Commercial warehouse construction"
+      ],
+      "threats": [
+        "Material supply disruptions during sand/monsoon bans"
+      ]
+    }
+  },
+  {
+    "id": "interlock_bricks",
+    "name": "Interlock Paver Block & Cement Brick Manufacturing",
+    "category": "Construction & Civil",
+    "icon": "fa-cubes-stacked",
+    "tags": [
+      "bricks",
+      "paver",
+      "cement",
+      "construction",
+      "interlock",
+      "manufacturing",
+      "concrete",
+      "blocks"
+    ],
+    "min": 40000,
+    "max": 180000,
+    "demand": 80,
+    "competition": 42,
+    "unitSellingPrice": 28,
+    "unitCost": 16,
+    "defaultMonthlyFixed": 7500,
+    "defaultDailyUnits": 400,
+    "description": "Manufacturing durable interlocking paver blocks, fly-ash bricks, and hollow concrete blocks for pathways, driveways, and wall construction.",
+    "targetCustomers": "Civil contractors, local builders, gram panchayats (village road paving), and individual homeowners.",
+    "products": "Zig-zag paver blocks, I-shape heavy duty blocks, 6-inch hollow concrete blocks, decorative garden curbs.",
+    "marketing": [
+      "Sample display racks placed at building material dealer shops.",
+      "Direct supply proposals to gram panchayats for village walkway paving tenders.",
+      "Banners along main highway and rural link roads."
+    ],
+    "resources": [
+      "Vibrating table machine with rubber paver moulds.",
+      "Cement, stone dust, quarry grit, and chemical hardening additives.",
+      "Open yard for block curing (water curing setup)."
+    ],
+    "budgetSplit": {
+      "Vibrating Table & Rubber Moulds": 42,
+      "Initial Raw Materials (Cement, Grit)": 32,
+      "Curing Setup & Wheelbarrows": 12,
+      "Transport & Marketing": 6,
+      "Buffer Reserve": 8
+    },
+    "risks": [
+      {
+        "r": "Block breakage during curing or transport",
+        "s": "medium",
+        "m": "Strictly follow 14-day water curing and precise chemical hardener ratios."
+      },
+      {
+        "r": "High initial transport freight costs",
+        "s": "medium",
+        "m": "Set minimum order quantities (MOQ 1,000 blocks) for free delivery within 10km."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "High volume repeat utility demand",
+        "Eligible for PMEGP 35% manufacturing subsidy"
+      ],
+      "weaknesses": [
+        "Requires open land area with uninterrupted water supply"
+      ],
+      "opportunities": [
+        "Coloured designer interlocking tiles for garden resorts",
+        "PMAY rural housing bulk supply"
+      ],
+      "threats": [
+        "Large automated brick factories price cutting on standard red clay bricks"
+      ]
+    }
+  },
+  {
+    "id": "electrical_plumbing",
+    "name": "Electrical, Plumbing & Sanitary Contracting",
+    "category": "Construction & Civil",
+    "icon": "fa-faucet-drip",
+    "tags": [
+      "plumbing",
+      "electrical",
+      "sanitary",
+      "wiring",
+      "pipe",
+      "fitting",
+      "contractor",
+      "repair",
+      "construction"
+    ],
+    "min": 15000,
+    "max": 50000,
+    "demand": 86,
+    "competition": 50,
+    "unitSellingPrice": 850,
+    "unitCost": 250,
+    "defaultMonthlyFixed": 3000,
+    "defaultDailyUnits": 4,
+    "description": "Complete building electrical wiring, PVC pipe plumbing, bathroom sanitary fittings, pump installations, and emergency leakage fixes.",
+    "targetCustomers": "New construction sites, apartment residents, commercial offices, and homeowners facing plumbing/electrical faults.",
+    "products": "New house concealed wiring contracts, bathroom plumbing installations, water motor pump repairs, AMC services.",
+    "marketing": [
+      "Visiting cards and stickers pasted on building electrical distribution boxes.",
+      "Partnership with local sanitaryware and electrical hardware stores for customer referrals.",
+      "WhatsApp listing with transparent standard rate card."
+    ],
+    "resources": [
+      "Wall groove cutting machine (chaser), pipe threading tools, and PPR pipe heat fusion welder.",
+      "Electrical multimeter, insulation tester, wire puller, and heavy hammer drill.",
+      "Emergency stock of pipes, elbows, MCBs, wires, and taps."
+    ],
+    "budgetSplit": {
+      "Wall Chaser & Power Tools": 40,
+      "Emergency Parts & Pipe Stock": 28,
+      "Safety Kit & Transport": 18,
+      "Branding & Cards": 6,
+      "Contingency Buffer": 8
+    },
+    "risks": [
+      {
+        "r": "Underquoting on complex concealed piping or wiring",
+        "s": "medium",
+        "m": "Do a physical site inspection and charge on per-point or per-sq-ft verified basis."
+      },
+      {
+        "r": "Electrical shock hazards during live wire repairs",
+        "s": "high",
+        "m": "Use rated insulated rubber tools, testers, and strict circuit breaker isolation."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Recession-proof daily essential service",
+        "High labor margin with zero unsold stock risk"
+      ],
+      "weaknesses": [
+        "Physically demanding labor inside dusty construction environments"
+      ],
+      "opportunities": [
+        "Solar inverter wiring & water geyser installation add-ons",
+        "Annual maintenance contracts (AMC)"
+      ],
+      "threats": [
+        "Uncertified freelance helpers offering poor quality work at lower rates"
+      ]
+    }
+  },
+  {
+    "id": "fabrication_welding",
+    "name": "Aluminum Fabrication & Steel Grill Workshop",
+    "category": "Construction & Civil",
+    "icon": "fa-shield",
+    "tags": [
+      "welding",
+      "fabrication",
+      "steel",
+      "aluminum",
+      "gates",
+      "grills",
+      "windows",
+      "doors",
+      "sheds"
+    ],
+    "min": 25000,
+    "max": 80000,
+    "demand": 79,
+    "competition": 46,
+    "unitSellingPrice": 1800,
+    "unitCost": 950,
+    "defaultMonthlyFixed": 4500,
+    "defaultDailyUnits": 3,
+    "description": "Custom fabrication of stainless steel gates, safety window grills, aluminum sliding windows, structural roof sheds, and railings.",
+    "targetCustomers": "New house builders, commercial shops installing shutter gates, and factories needing industrial sheds.",
+    "products": "Designer main gates, balcony safety grills, aluminum glass partitions, industrial tin roofing sheds.",
+    "marketing": [
+      "Catalogue of modern laser-cut gate designs shared on WhatsApp.",
+      "Signage board near local construction material supply hubs.",
+      "Tie-ups with local civil contractors and architects."
+    ],
+    "resources": [
+      "Arc/MIG welding machine, heavy angle cutter, and chop saw.",
+      "Grinding machine, drill press, and safety welding helmets.",
+      "Inventory of MS square pipes, steel rods, and primer paint."
+    ],
+    "budgetSplit": {
+      "Welding Machine & Cutters": 45,
+      "Raw Steel & Aluminum Profiles": 28,
+      "Workshop Safety & Paint Gun": 15,
+      "Signage & Marketing": 5,
+      "Contingency Buffer": 7
+    },
+    "risks": [
+      {
+        "r": "Fabrication dimension errors leading to site rejection",
+        "s": "high",
+        "m": "Always take 2 independent site measurements with digital laser tape before cutting metal."
+      },
+      {
+        "r": "Sparks and eye flash burns during welding",
+        "s": "high",
+        "m": "Mandatory auto-darkening welding shields, leather aprons, and fire extinguisher in workshop."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "High value project tickets (₹15k to ₹1.5 Lakh)",
+        "Custom personalized metalwork"
+      ],
+      "weaknesses": [
+        "Heavy power requirement (three-phase electricity connection needed)"
+      ],
+      "opportunities": [
+        "Modern laser-cut CNC metal screens",
+        "Agricultural trailer and implement fabrication"
+      ],
+      "threats": [
+        "Steel commodity price fluctuations"
+      ]
+    }
+  },
+  {
+    "id": "snacks",
+    "name": "Homemade Snacks, Pickles & Sweets",
+    "category": "Food & Agro",
+    "icon": "fa-cookie-bite",
+    "tags": [
+      "cooking",
+      "food",
+      "homemade",
+      "baking",
+      "kitchen",
+      "recipe",
+      "snacks",
+      "namkeen",
+      "sweets"
+    ],
+    "min": 15000,
+    "max": 45000,
+    "demand": 82,
+    "competition": 55,
+    "unitSellingPrice": 120,
+    "unitCost": 65,
+    "defaultMonthlyFixed": 3500,
+    "defaultDailyUnits": 15,
+    "description": "Small-batch production and packaging of authentic local namkeen, pickles, chips, and festival sweets from a home kitchen.",
+    "targetCustomers": "Local families, school/college canteens, neighborhood tea stalls, kirana shops, and festive gifting clients.",
+    "products": "Packaged signature namkeen (200g/500g), home-style mango/lime pickles, seasonal festive sweet hampers, office snack jars.",
+    "marketing": [
+      "WhatsApp broadcast lists & status catalogs to neighborhood and apartment groups.",
+      "Free tasting samples placed at 3-4 busy local kirana and tea shops.",
+      "Stalls at temple fairs, community gatherings, and weekly haats.",
+      "Custom branded packaging with contact number for easy reorders."
+    ],
+    "resources": [
+      "Commercial-grade deep fryer / heavy-bottom kadai and gas burner.",
+      "Digital weighing scale & heat-sealing machine (₹1,500).",
+      "Airtight food-grade plastic containers & custom printed stickers.",
+      "FSSAI Basic Registration certificate."
+    ],
+    "budgetSplit": {
+      "Ingredients & Raw Stock": 38,
+      "Packaging & Heat Sealer": 22,
+      "Kitchen Tools & Fryer": 20,
+      "FSSAI & Basic Branding": 8,
+      "Emergency Contingency": 12
+    },
+    "risks": [
+      {
+        "r": "Food spoilage or oil rancidity on unsold inventory",
+        "s": "high",
+        "m": "Adopt Make-to-Order and 2-day small batch production cycles with airtight nitrogen/seal packing."
+      },
+      {
+        "r": "Inconsistent taste across different batches",
+        "s": "medium",
+        "m": "Standardize spice formulas by exact gram weight rather than volume measurements."
+      },
+      {
+        "r": "Local price competition from factory brands",
+        "s": "medium",
+        "m": "Position as 100% pure oil, preservative-free, authentic homemade taste rather than discounting."
+      },
+      {
+        "r": "Seasonal drop in demand between festive periods",
+        "s": "low",
+        "m": "Introduce daily tea-time savory staples (diet mixture, roasted murmura) for continuous sales."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Low initial capital requirement",
+        "High gross profit margin (45-50%)",
+        "Direct word-of-mouth scalability"
+      ],
+      "weaknesses": [
+        "Perishable shelf life (30-60 days)",
+        "Labor intensive during peak festival weeks"
+      ],
+      "opportunities": [
+        "Corporate festival gifting",
+        "Subscription snack boxes for local offices"
+      ],
+      "threats": [
+        "Sudden spike in edible oil and spice commodity prices"
+      ]
+    }
+  },
+  {
+    "id": "cold_press_oil",
+    "name": "Cold-Pressed Edible Oil Expeller Mill (Wood Press / Marachekku)",
+    "category": "Food & Agro",
+    "icon": "fa-bottle-droplet",
+    "tags": [
+      "oil",
+      "mustard",
+      "groundnut",
+      "coconut",
+      "sesame",
+      "cold pressed",
+      "health",
+      "organic",
+      "mill"
+    ],
+    "min": 45000,
+    "max": 180000,
+    "demand": 85,
+    "competition": 38,
+    "unitSellingPrice": 320,
+    "unitCost": 180,
+    "defaultMonthlyFixed": 6500,
+    "defaultDailyUnits": 20,
+    "description": "Extraction and direct bottling of 100% pure chemical-free cold-pressed oils (Groundnut, Mustard, Coconut, Sesame) for health-conscious families.",
+    "targetCustomers": "Health-conscious households, diabetic/cardiac patients, local Ayurvedic doctors, and organic grocery stores.",
+    "products": "Cold-pressed mustard oil (1L), pure groundnut oil, virgin coconut oil, residual oil cake (sold as premium cattle feed).",
+    "marketing": [
+      "Live transparent oil pressing at the storefront or market stall.",
+      "Free 100ml trial bottles to 30 neighborhood homes.",
+      "WhatsApp subscription with monthly refill discount."
+    ],
+    "resources": [
+      "Compact commercial wooden/stone cold-press oil machine (wood ghani).",
+      "Raw seed inventory (certified groundnut, mustard seeds).",
+      "Glass/food-grade PET bottles, caps, filter setup, and FSSAI license."
+    ],
+    "budgetSplit": {
+      "Oil Expeller Machine": 48,
+      "Raw Seeds Stock (500kg)": 28,
+      "Bottling, Labels & FSSAI": 12,
+      "Signage & Marketing": 5,
+      "Working Capital Buffer": 7
+    },
+    "risks": [
+      {
+        "r": "Seed moisture causing rapid oil sedimentation",
+        "s": "medium",
+        "m": "Sun-dry seeds thoroughly and use 2-stage micron cloth gravity filtering."
+      },
+      {
+        "r": "Seed price fluctuations in commodity markets",
+        "s": "medium",
+        "m": "Procure seeds in bulk during harvest peak season directly from APMC mandis."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "High consumer premium for unrefined oil (2x price of refined oil)",
+        "Valuable oil cake byproduct sales (₹30/kg)"
+      ],
+      "weaknesses": [
+        "Lower oil extraction yield (40-45%) compared to hot chemical extraction"
+      ],
+      "opportunities": [
+        "Export to metropolitan cities via e-commerce",
+        "Herbal hair oil formulations"
+      ],
+      "threats": [
+        "Adulterated loose oil sold cheaply in traditional grocery shops"
+      ]
+    }
+  },
+  {
+    "id": "dairy",
+    "name": "Micro Dairy & Pure Milk Delivery",
+    "category": "Food & Agro",
+    "icon": "fa-cow",
+    "tags": [
+      "farming",
+      "animals",
+      "livestock",
+      "dairy",
+      "poultry",
+      "milk",
+      "paneer",
+      "ghee",
+      "cattle"
+    ],
+    "min": 35000,
+    "max": 120000,
+    "demand": 88,
+    "competition": 52,
+    "unitSellingPrice": 65,
+    "unitCost": 38,
+    "defaultMonthlyFixed": 6000,
+    "defaultDailyUnits": 35,
+    "description": "Small-scale cattle maintenance delivering unadulterated pure cow/buffalo milk, fresh paneer, and homemade Vedic bilona ghee.",
+    "targetCustomers": "Families with young children, elders requiring pure milk, local sweet makers, and tea stalls.",
+    "products": "Daily morning fresh milk delivery (liters), weekly fresh soft paneer, premium A2 cow ghee jars.",
+    "marketing": [
+      "Offer 2 days free morning milk trial to 20 neighbourhood houses.",
+      "Perform open lactometer / purity test in front of prospective buyers.",
+      "Monthly subscription prepaid cards with discounts.",
+      "Word-of-mouth incentives for referring neighbors."
+    ],
+    "resources": [
+      "Milking cows/buffaloes or tie-up with local dairy farmers.",
+      "Clean steel milking cans, chilling cool-box, and glass/pouch packaging.",
+      "Fodder supply contract, cattle shed sanitization supplies.",
+      "Basic delivery vehicle / bicycle carrier crate."
+    ],
+    "budgetSplit": {
+      "Livestock / Advance Sourcing": 45,
+      "Fodder & Vet Nutrition": 22,
+      "Storage Chiller & Steel Cans": 15,
+      "Delivery Gear & Testing Kit": 8,
+      "Emergency Veterinary Reserve": 10
+    },
+    "risks": [
+      {
+        "r": "Cattle health issues or sudden drop in milk yield",
+        "s": "high",
+        "m": "Enforce scheduled veterinary deworming/vaccinations and maintain emergency medical fund."
+      },
+      {
+        "r": "Rapid spoilage of unsold milk during summer",
+        "s": "high",
+        "m": "Convert all evening surplus milk immediately into paneer, curd, or ghee."
+      },
+      {
+        "r": "High cattle feed and green fodder price inflation",
+        "s": "medium",
+        "m": "Cultivate own green fodder (Napier grass / sorghum) on field boundaries."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Daily recurring cash flow with sticky customers",
+        "Huge value addition in Ghee & Paneer (2x profit)"
+      ],
+      "weaknesses": [
+        "Zero holiday business requiring 365-day attention"
+      ],
+      "opportunities": [
+        "Traditional bilona ghee sold at ₹1,500-2,000/kg online",
+        "Buttermilk & curd cups"
+      ],
+      "threats": [
+        "Large cooperative dairies (Amul/Nandini) distribution reach"
+      ]
+    }
+  },
+  {
+    "id": "cloud_kitchen",
+    "name": "Cloud Kitchen & Daily Tiffin / Catering Hub",
+    "category": "Food & Agro",
+    "icon": "fa-utensils",
+    "tags": [
+      "food",
+      "tiffin",
+      "catering",
+      "kitchen",
+      "cloud kitchen",
+      "delivery",
+      "meals",
+      "lunch",
+      "dinner"
+    ],
+    "min": 20000,
+    "max": 60000,
+    "demand": 84,
+    "competition": 54,
+    "unitSellingPrice": 90,
+    "unitCost": 45,
+    "defaultMonthlyFixed": 4000,
+    "defaultDailyUnits": 30,
+    "description": "Home-style nutritious daily lunch & dinner tiffin delivery for bachelors, office workers, hospital caretakers, and small family events.",
+    "targetCustomers": "Office employees, PG students, elderly couples needing light meals, and local clinic staff.",
+    "products": "Monthly tiffin subscription (Roti, Sabzi, Dal, Rice), healthy diet salads, weekend mini-catering packages.",
+    "marketing": [
+      "Pamphlet distribution at nearby IT parks, coaching institutes, and hostels.",
+      "Free first trial meal for hostel wardens and office managers.",
+      "WhatsApp weekly rotating menu updates with photo previews."
+    ],
+    "resources": [
+      "Commercial gas stove & large batch pressure cookers.",
+      "Stainless steel tiffin boxes or 3-compartment disposable meal trays.",
+      "FSSAI food registration and delivery boy / delivery vehicle."
+    ],
+    "budgetSplit": {
+      "Kitchen Equipment & Cookware": 35,
+      "Tiffin Boxes & Packaging": 25,
+      "Initial Raw Materials & Spices": 22,
+      "FSSAI & Marketing": 8,
+      "Contingency Buffer": 10
+    },
+    "risks": [
+      {
+        "r": "Customer taste fatigue on repeated weekly menus",
+        "s": "medium",
+        "m": "Rotate menu with 4 distinct regional variations and introduce Wednesday/Sunday special dishes."
+      },
+      {
+        "r": "Delayed meal delivery during peak lunch rush (1-2 PM)",
+        "s": "high",
+        "m": "Finish batch cooking by 11:30 AM and map delivery route by geographic clusters."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Predictable recurring monthly subscription cash flow",
+        "Low overhead with zero dining space rent"
+      ],
+      "weaknesses": [
+        "Tight daily morning execution deadlines"
+      ],
+      "opportunities": [
+        "Corporate bulk pantry catering",
+        "Diet / diabetic customized tiffins"
+      ],
+      "threats": [
+        "Deep-discounted Zomato/Swiggy food court deals"
+      ]
+    }
+  },
+  {
+    "id": "kirana",
+    "name": "Modernized Kirana & Daily Essentials Store",
+    "category": "Retail & Commerce",
+    "icon": "fa-shop",
+    "tags": [
+      "retail",
+      "trading",
+      "grocery",
+      "shop",
+      "store",
+      "provisions",
+      "kirana",
+      "fmcg",
+      "staples"
+    ],
+    "min": 40000,
+    "max": 150000,
+    "demand": 90,
+    "competition": 68,
+    "unitSellingPrice": 200,
+    "unitCost": 165,
+    "defaultMonthlyFixed": 7500,
+    "defaultDailyUnits": 40,
+    "description": "Neighbourhood grocery and provisions retail store offering curated essentials, fast home delivery on WhatsApp, and digital payments.",
+    "targetCustomers": "Local apartment residents, elderly citizens, and families wanting convenient daily milk, grains, spices, and toiletries.",
+    "products": "Packaged grains, edible oils, spices, personal care, dairy items, beverages, and snack essentials.",
+    "marketing": [
+      "Free 15-minute doorstep delivery on minimum ₹200 order within 1km radius.",
+      "Special monthly grocery bundle discounts for repeat households.",
+      "Eye-catching storefront LED sign with clear price transparent boards.",
+      "Digital billing with automatic SMS/WhatsApp bill receipt."
+    ],
+    "resources": [
+      "Rented shop space with good road visibility and display racks.",
+      "Digital electronic weighing scale and barcode/billing software app.",
+      "Initial wholesale stock of top 50 fast-moving FMCG items.",
+      "Shop & Establishment trade license."
+    ],
+    "budgetSplit": {
+      "Fast-moving Inventory Stock": 50,
+      "Racks, Counter & Weighing Scale": 25,
+      "Shop Advance Deposit / Rent": 15,
+      "Signage & Licensing": 5,
+      "Working Capital": 5
+    },
+    "risks": [
+      {
+        "r": "Severe working capital lock-up in slow-moving items",
+        "s": "high",
+        "m": "Stock strictly fast-moving consumer items; restock 2x per week from wholesale mandis."
+      },
+      {
+        "r": "Customer default on traditional credit khata books",
+        "s": "high",
+        "m": "Limit credit strictly to verified regulars with a hard ₹1,000 cap and weekly clearance."
+      },
+      {
+        "r": "Competition from quick-commerce delivery apps",
+        "s": "medium",
+        "m": "Compete on hyper-local trust, loose grain quality check, and personalized credit."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "High constant footfall with daily household demand",
+        "Resilient in any economic environment"
+      ],
+      "weaknesses": [
+        "Low gross margins (15-20%) requiring high sales volume"
+      ],
+      "opportunities": [
+        "Add value items: fresh organic veggies, milk, mobile recharge",
+        "Local WhatsApp ordering"
+      ],
+      "threats": [
+        "Blinkit / Zepto dark stores expanding into tier 2-3 locations"
+      ]
+    }
+  },
+  {
+    "id": "stationery_xerox",
+    "name": "Stationery, Xerox & CSC Citizen Services Kiosk",
+    "category": "Retail & Commerce",
+    "icon": "fa-print",
+    "tags": [
+      "stationery",
+      "xerox",
+      "printing",
+      "csc",
+      "pan card",
+      "aadhaar",
+      "books",
+      "school",
+      "forms",
+      "lending"
+    ],
+    "min": 25000,
+    "max": 75000,
+    "demand": 83,
+    "competition": 48,
+    "unitSellingPrice": 40,
+    "unitCost": 12,
+    "defaultMonthlyFixed": 3800,
+    "defaultDailyUnits": 45,
+    "description": "Stationery supplies, color printing, Xerox, spiral binding, and online citizen services (PAN card, Aadhaar prints, online form filling, utility bill payments).",
+    "targetCustomers": "School and college students, government office visitors, job applicants, and local residents needing document assistance.",
+    "products": "Student notebooks/pens, Xerox/printouts, passport photos, government scheme online form applications, PVC card printing.",
+    "marketing": [
+      "Prime location near school, college, court, or government tehsil office.",
+      "Big board listing all available citizen services (Aadhaar/PAN/Pension forms).",
+      "School opening season student discounts on bulk notebook bundles."
+    ],
+    "resources": [
+      "Heavy-duty multifunction duplex laser printer/copier (Canon/Epson).",
+      "Desktop PC with scanner, internet connection, and photo printer.",
+      "Lamination machine, spiral binder, and stationery inventory."
+    ],
+    "budgetSplit": {
+      "Duplex Copier & PC Setup": 50,
+      "Stationery & Paper Stock": 25,
+      "Shop Racks & Signage": 12,
+      "Software & CSC Portal ID": 5,
+      "Buffer Reserve": 8
+    },
+    "risks": [
+      {
+        "r": "Printer breakdowns during examination or admission rush",
+        "s": "medium",
+        "m": "Keep spare toner cartridge, drum unit, and technician support on retainer."
+      },
+      {
+        "r": "Low margin on standard monochrome photocopies (₹1-2)",
+        "s": "low",
+        "m": "Bundle high-margin services: online application forms (₹50-100), color photos, and lamination."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "High gross margins on printing and form services (70%+)",
+        "Daily steady student footfall"
+      ],
+      "weaknesses": [
+        "Quiet summer holiday period when schools close"
+      ],
+      "opportunities": [
+        "Money transfer / micro-ATM banking point (AePS)",
+        "Project binding & thesis printing"
+      ],
+      "threats": [
+        "100% digital smartphones reducing basic printout needs"
+      ]
+    }
+  },
+  {
+    "id": "repair",
+    "name": "Smartphone & Electronics Repair Kiosk",
+    "category": "Technical & Auto",
+    "icon": "fa-mobile-screen-button",
+    "tags": [
+      "technical",
+      "electronics",
+      "repair",
+      "mobile",
+      "gadgets",
+      "hardware",
+      "screen",
+      "charging"
+    ],
+    "min": 20000,
+    "max": 65000,
+    "demand": 86,
+    "competition": 58,
+    "unitSellingPrice": 600,
+    "unitCost": 280,
+    "defaultMonthlyFixed": 5000,
+    "defaultDailyUnits": 6,
+    "description": "Fast-turnaround smartphone display replacement, charging jack repair, battery swap, software flashing, and accessory sales.",
+    "targetCustomers": "Neighborhood residents, gig delivery workers, students, and small shop owners who depend on their phones daily.",
+    "products": "Screen repairs, battery replacements, charging port fixes, tempered glass installation, cables & chargers.",
+    "marketing": [
+      "Promote \"30-Minute Screen Fix\" guarantee with clear price card.",
+      "Google Business Profile setup with customer review QR code at the counter.",
+      "Handbill flyers distributed at local bus stands and markets.",
+      "Old phone buyback / exchange evaluation."
+    ],
+    "resources": [
+      "SMD rework station, soldering station, and LCD separator machine.",
+      "Precision screwdriver toolkit, multimeter, and microscope/magnifier.",
+      "Initial inventory of common fast-moving screens, batteries, and cables.",
+      "Trade license & shop counter setup."
+    ],
+    "budgetSplit": {
+      "Repair Equipment & Toolkit": 35,
+      "Fast-moving Spare Parts": 32,
+      "Counter Setup & Signage": 18,
+      "Marketing & Tooling": 5,
+      "Working Capital": 10
+    },
+    "risks": [
+      {
+        "r": "Damaging motherboards or fingerprint sensors during repair",
+        "s": "high",
+        "m": "Use pre-repair device checklist signed by customer before opening devices."
+      },
+      {
+        "r": "Defective spare parts from wholesale distributors",
+        "s": "medium",
+        "m": "Partner with verified distributors offering 30-day part warranty replacement."
+      },
+      {
+        "r": "Rapid obsolescence of smartphone models",
+        "s": "low",
+        "m": "Stock spares only for the top 5-6 mainstream local models (Xiaomi, Samsung, Realme)."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Essential recession-proof utility service",
+        "Immediate cash-in-hand transactions"
+      ],
+      "weaknesses": [
+        "Requires continuous learning as phone designs evolve"
+      ],
+      "opportunities": [
+        "Accessory sales (high 60% margins)",
+        "Second-hand refurbished phone sales"
+      ],
+      "threats": [
+        "Authorized brand service centers offering discounted campaign repairs"
+      ]
+    }
+  },
+  {
+    "id": "two_wheeler_garage",
+    "name": "Two-Wheeler Servicing & EV Bike Repair Garage",
+    "category": "Technical & Auto",
+    "icon": "fa-motorcycle",
+    "tags": [
+      "bike",
+      "motorcycle",
+      "garage",
+      "repair",
+      "mechanic",
+      "automobile",
+      "puncture",
+      "oil change",
+      "ev"
+    ],
+    "min": 25000,
+    "max": 75000,
+    "demand": 85,
+    "competition": 50,
+    "unitSellingPrice": 450,
+    "unitCost": 160,
+    "defaultMonthlyFixed": 4500,
+    "defaultDailyUnits": 6,
+    "description": "Periodic bike servicing, engine oil change, brake overhaul, clutch plate replacement, tubeless puncture fixes, and EV electric scooter troubleshooting.",
+    "targetCustomers": "Daily two-wheeler commuters, food/e-commerce delivery riders, students, and local transport workers.",
+    "products": "General full service package (₹350-500), engine oil replacement, brake pad change, foam wash & polish.",
+    "marketing": [
+      "Promotional \"Free Brake & Chain Checkup\" drive for first 50 customers.",
+      "Special monthly AMC tie-up for local Zomato/Swiggy delivery riders.",
+      "Roadside billboard on busy connecting intersection."
+    ],
+    "resources": [
+      "Hydraulic/mechanical bike service ramp or stand.",
+      "Air compressor, impact wrench, socket sets, and oil drain drum.",
+      "Fast-moving stock of engine oils (Castrol/Motul), spark plugs, cables, and brake pads."
+    ],
+    "budgetSplit": {
+      "Compressor, Ramp & Tools": 42,
+      "Oils & Fast-Moving Spares": 28,
+      "Shed Setup & Signage": 15,
+      "Marketing & Banners": 5,
+      "Buffer Reserve": 10
+    },
+    "risks": [
+      {
+        "r": "Customer distrust regarding unnecessary part replacements",
+        "s": "medium",
+        "m": "Always show old replaced parts to the customer and get phone confirmation before buying parts."
+      },
+      {
+        "r": "Oil disposal environmental regulations",
+        "s": "medium",
+        "m": "Store used engine oil in sealed drums and sell to authorized recyclers for extra revenue."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Over 75% of Indian households own two-wheelers",
+        "High recurring service volume every 3 months"
+      ],
+      "weaknesses": [
+        "Dirty manual workspace requiring physical stamina"
+      ],
+      "opportunities": [
+        "Electric two-wheeler battery and controller repair",
+        "Foam washing add-on"
+      ],
+      "threats": [
+        "Authorized showroom free service coupons during new bike purchase"
+      ]
+    }
+  },
+  {
+    "id": "paper_bag_making",
+    "name": "Eco Paper Bag & Biodegradable Packaging Unit",
+    "category": "Manufacturing & Industry",
+    "icon": "fa-bag-shopping",
+    "tags": [
+      "paper",
+      "bags",
+      "packaging",
+      "manufacturing",
+      "eco friendly",
+      "plastic ban",
+      "kraft paper"
+    ],
+    "min": 20000,
+    "max": 70000,
+    "demand": 83,
+    "competition": 40,
+    "unitSellingPrice": 8,
+    "unitCost": 4.2,
+    "defaultMonthlyFixed": 3500,
+    "defaultDailyUnits": 250,
+    "description": "Manufacturing eco-friendly brown kraft paper shopping bags, grocery pouches, and custom branded carry bags following plastic ban enforcement.",
+    "targetCustomers": "Boutiques, garment stores, sweet shops, medical pharmacies, and organic supermarkets.",
+    "products": "Small 500g medicine pouches, medium 2kg sweet shop bags, large retail garment carry bags with handles.",
+    "marketing": [
+      "Free 20-sample pack delivered to local retail shop owners with their logo stamp.",
+      "Pitch plastic-free compliance advantages to local merchant associations.",
+      "Bulk wholesale pricing for 1,000+ bag bundles."
+    ],
+    "resources": [
+      "Manual / semi-automatic paper creasing & eyelet punching machine.",
+      "Kraft paper rolls (70-120 GSM), water-based adhesive, and cotton rope handles.",
+      "Screen printing frame for custom shop logo printing."
+    ],
+    "budgetSplit": {
+      "Creasing & Eyelet Machine": 35,
+      "Kraft Paper Rolls & Glue": 38,
+      "Screen Printing Setup": 12,
+      "Marketing & Samples": 7,
+      "Contingency Buffer": 8
+    },
+    "risks": [
+      {
+        "r": "Moisture softening glue during monsoon",
+        "s": "medium",
+        "m": "Use high-grade water-resistant PVA adhesive and store paper in dry plastic wrapping."
+      },
+      {
+        "r": "Paper price volatility in pulp mills",
+        "s": "medium",
+        "m": "Lock in 3-month supply contracts with regional paper wholesale distributors."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Strong government ban on single-use plastic carry bags",
+        "High volume repeat wholesale orders"
+      ],
+      "weaknesses": [
+        "Lower profit per unit requiring high batch output"
+      ],
+      "opportunities": [
+        "Export quality luxury foiled shopping bags for wedding boutiques",
+        "Food-grade oil-resistant paper wraps"
+      ],
+      "threats": [
+        "Non-woven polypropylene bag black market competition"
+      ]
+    }
+  },
+  {
+    "id": "beauty_parlour",
+    "name": "Beauty Parlour, Bridal Makeup & Skin Studio",
+    "category": "Beauty & Wellness",
+    "icon": "fa-spa",
+    "tags": [
+      "beauty",
+      "salon",
+      "makeup",
+      "bridal",
+      "skincare",
+      "hair",
+      "parlour",
+      "grooming",
+      "facial"
+    ],
+    "min": 20000,
+    "max": 65000,
+    "demand": 86,
+    "competition": 55,
+    "unitSellingPrice": 650,
+    "unitCost": 140,
+    "defaultMonthlyFixed": 4000,
+    "defaultDailyUnits": 5,
+    "description": "Home or shop-based beauty salon offering facials, threading, waxing, hair styling, bridal makeup packages, and skin treatments.",
+    "targetCustomers": "Local women, working professionals, college students, and brides/wedding families.",
+    "products": "Monthly grooming packages, herbal facials, keratin hair spa, complete wedding bridal makeover.",
+    "marketing": [
+      "Before & After makeover transformation reels on Instagram & WhatsApp status.",
+      "Inaugural \"Bring a Friend & Get 30% Off\" referral vouchers.",
+      "Bridal consultation camps during wedding season."
+    ],
+    "resources": [
+      "Hydraulic salon chair, mirror console with ring lights, and facial steamer.",
+      "Wax heater, hair dryer, straightener, and professional makeup kit (MAC/Kryolan).",
+      "Hygienic disposables, towels, and skin care consumables."
+    ],
+    "budgetSplit": {
+      "Salon Equipment & Lighting": 38,
+      "Professional Cosmetics & Skin Kits": 32,
+      "Room Decor & Mirrors": 16,
+      "Marketing & Pamphlets": 6,
+      "Contingency Buffer": 8
+    },
+    "risks": [
+      {
+        "r": "Skin allergic reaction from cosmetic products",
+        "s": "high",
+        "m": "Always conduct a mandatory 5-minute skin patch test before applying new facial products."
+      },
+      {
+        "r": "Weekday customer footfall drop",
+        "s": "medium",
+        "m": "Introduce special Tuesday-Thursday discount combo packages."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Extremely high profit margin on services (75-80%)",
+        "High-ticket bridal bookings (₹5k - ₹25k)"
+      ],
+      "weaknesses": [
+        "Seasonal feast-and-famine cycles driven by wedding calendar"
+      ],
+      "opportunities": [
+        "Home-visit doorstep beauty services",
+        "Self-grooming workshops for young women"
+      ],
+      "threats": [
+        "Home salon aggregator apps (Urban Company) in tier 1-2 cities"
+      ]
+    }
+  },
+  {
+    "id": "digital_marketing",
+    "name": "Digital Marketing & Social Media Agency for Local Businesses",
+    "category": "Digital & Creative",
+    "icon": "fa-bullhorn",
+    "tags": [
+      "digital",
+      "marketing",
+      "social media",
+      "seo",
+      "instagram",
+      "website",
+      "design",
+      "freelance",
+      "ads"
+    ],
+    "min": 10000,
+    "max": 35000,
+    "demand": 80,
+    "competition": 55,
+    "unitSellingPrice": 4000,
+    "unitCost": 600,
+    "defaultMonthlyFixed": 2500,
+    "defaultDailyUnits": 1,
+    "description": "Managing Instagram pages, Google Business listings, local targeted ads, and poster designs for local restaurants, clinics, tutors, and boutiques.",
+    "targetCustomers": "Local shop owners, real estate agents, doctors, private schools, and restaurants wanting more customer footfall.",
+    "products": "Monthly Social Media Retainer (12 posts + 4 reels + Google reviews), Meta Local Ad Campaigns, Logo & Poster Design.",
+    "marketing": [
+      "Audit 5 local businesses on Google Maps and show them how to rank #1 for free.",
+      "Case study showcase demonstrating how a local client doubled their footfall.",
+      "Direct outreach to newly opened local shops."
+    ],
+    "resources": [
+      "Laptop / smartphone with Canva Pro / Adobe tools.",
+      "High-speed broadband internet connection.",
+      "Portfolio website and client contract templates."
+    ],
+    "budgetSplit": {
+      "Software Subscriptions (Canva, Tools)": 35,
+      "Portfolio Website & Ads": 30,
+      "Client Acquisition Outreach": 18,
+      "Contingency Buffer": 17
+    },
+    "risks": [
+      {
+        "r": "Client expecting overnight viral results without ad budget",
+        "s": "medium",
+        "m": "Set clear expectations focusing on steady local Google Maps SEO and repeat customer engagement."
+      },
+      {
+        "r": "Delayed monthly retainer payments",
+        "s": "medium",
+        "m": "Charge 100% advance monthly retainer on the 1st of every month before posting content."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Zero inventory / zero machinery risk with 85%+ net margins",
+        "Work remotely with recurring monthly income"
+      ],
+      "weaknesses": [
+        "Requires continuous creative content generation and algorithm tracking"
+      ],
+      "opportunities": [
+        "AI automation & WhatsApp chatbot integration for local stores",
+        "Video reel production"
+      ],
+      "threats": [
+        "AI automated design tools enabling DIY business owners"
+      ]
+    }
+  },
+  {
+    "id": "solar",
+    "name": "Rural Solar Appliance Installation & Servicing",
+    "category": "Green Tech",
+    "icon": "fa-sun",
+    "tags": [
+      "solar",
+      "energy",
+      "green",
+      "repair",
+      "electrical",
+      "farming",
+      "pumps",
+      "clean tech",
+      "installation"
+    ],
+    "min": 25000,
+    "max": 75000,
+    "demand": 80,
+    "competition": 38,
+    "unitSellingPrice": 1500,
+    "unitCost": 600,
+    "defaultMonthlyFixed": 4000,
+    "defaultDailyUnits": 2,
+    "description": "Installation, cleaning, battery maintenance, and servicing of solar home lighting systems, solar farm fence energizers, and solar water pumps.",
+    "targetCustomers": "Farmers using solar water pumps, rural homes with erratic electricity, poultry farms, and small commercial establishments.",
+    "products": "Solar panel installation, annual maintenance contracts (AMC), inverter battery desulfation, solar fence repairs.",
+    "marketing": [
+      "Demonstration at local village panchayat meetings and farmers cooperatives.",
+      "Tie-up with regional solar equipment dealers as an authorized local installer.",
+      "Distribute informative pamphlets on PM-KUSUM government solar subsidies.",
+      "Quick emergency breakdown repair hotline for agricultural pumps."
+    ],
+    "resources": [
+      "Solar multimeter, angle finder, clamp meter, and electrical safety toolkit.",
+      "Ladder, drill machine, panel cleaning brushes, and wire crimpers.",
+      "Stock of common DC MCBs, solar connectors (MC4), and battery terminals.",
+      "Two-wheeler with tool carrier box."
+    ],
+    "budgetSplit": {
+      "Electrical Testing Gear & Tools": 40,
+      "Fast-moving Spare Cables & MC4 Connectors": 25,
+      "Safety Kit & Transport Setup": 18,
+      "Marketing & Demo Board": 7,
+      "Contingency Buffer": 10
+    },
+    "risks": [
+      {
+        "r": "Electrical shock or roof fall hazards during high-voltage installation",
+        "s": "high",
+        "m": "Use certified insulated tools, safety harness, and undergo formal solar rooftop training."
+      },
+      {
+        "r": "Customer delays in paying AMC service fees",
+        "s": "medium",
+        "m": "Bundle 2 free seasonal check-ups into upfront annual prepaid contract."
+      },
+      {
+        "r": "Cheap duplicate inverter batteries causing customer disputes",
+        "s": "low",
+        "m": "Source parts strictly from certified OEM distributors with manufacturer warranty cards."
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Massive government push with PM Surya Ghar & PM-KUSUM",
+        "Very low local competition in rural belts"
+      ],
+      "weaknesses": [
+        "Requires technical certification and safety discipline"
+      ],
+      "opportunities": [
+        "Solar DC appliance sales (fans, streetlights, battery packs)",
+        "Agri-solar pump upgrades"
+      ],
+      "threats": [
+        "Local uncertified electricians undercutting prices with shoddy wiring"
+      ]
+    }
+  }
+]
